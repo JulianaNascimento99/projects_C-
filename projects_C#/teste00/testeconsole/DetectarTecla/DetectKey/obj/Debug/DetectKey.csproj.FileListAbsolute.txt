@@ -1,0 +1,10 @@
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\bin\Debug\DetectKey.exe.config
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\bin\Debug\DetectKey.exe
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\bin\Debug\DetectKey.pdb
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\obj\Debug\DetectKey.csproj.AssemblyReference.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\obj\Debug\DetectKey.Form1.resources
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\obj\Debug\DetectKey.Properties.Resources.resources
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\obj\Debug\DetectKey.csproj.GenerateResource.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\obj\Debug\DetectKey.csproj.CoreCompileInputs.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\obj\Debug\DetectKey.exe
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\DetectarTecla\DetectKey\obj\Debug\DetectKey.pdb

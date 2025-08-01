@@ -1,0 +1,90 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|c:\\users\\juliana\\projects\\codificados_c#\\teste00\\testeconsole\\loginsenha\\loginsenha\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57BC6EE3-1EBB-4828-BFEC-51D357E2670F}|LoginSenha.csproj|solutionrelative:form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form2.cs",
+              "RelativeToolTip": "Form2.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-22T00:50:25.826Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form2.cs",
+              "RelativeDocumentMoniker": "Form2.cs",
+              "ToolTip": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form2.cs [Design]",
+              "RelativeToolTip": "Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T23:33:16.571Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T23:08:37.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Juliana\\projects\\Codificados_C#\\teste00\\testeconsole\\LoginSenha\\LoginSenha\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-21T21:43:59.754Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

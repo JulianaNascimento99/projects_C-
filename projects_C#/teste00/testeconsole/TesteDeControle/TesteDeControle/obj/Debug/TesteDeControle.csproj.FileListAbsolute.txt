@@ -1,0 +1,10 @@
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\bin\Debug\TesteDeControle.exe.config
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\bin\Debug\TesteDeControle.exe
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\bin\Debug\TesteDeControle.pdb
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\obj\Debug\TesteDeControle.csproj.AssemblyReference.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\obj\Debug\TesteDeControle.Form1.resources
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\obj\Debug\TesteDeControle.Properties.Resources.resources
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\obj\Debug\TesteDeControle.csproj.GenerateResource.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\obj\Debug\TesteDeControle.csproj.CoreCompileInputs.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\obj\Debug\TesteDeControle.exe
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\TesteDeControle\TesteDeControle\obj\Debug\TesteDeControle.pdb

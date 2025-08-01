@@ -1,0 +1,11 @@
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\bin\Debug\LoginSenha.exe.config
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\bin\Debug\LoginSenha.exe
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\bin\Debug\LoginSenha.pdb
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.csproj.AssemblyReference.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.Form1.resources
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.Properties.Resources.resources
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.csproj.GenerateResource.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.csproj.CoreCompileInputs.cache
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.exe
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.pdb
+C:\Users\Juliana\projects\Codificados_C#\teste00\testeconsole\LoginSenha\LoginSenha\obj\Debug\LoginSenha.Form2.resources
